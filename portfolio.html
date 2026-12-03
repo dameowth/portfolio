@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>dameowth | Portfolio</title>
+  <link rel="stylesheet" href="/pages/portfolio.css">
+  <script type="module" src="/scripts/portfolio.js"></script>
+</head>
+<body class="page">
+  <div class="container">
+    <header class="header">
+      <a class="header__brand" href="#inicio">dameowth</a>
+      <nav class="header__nav">
+        <a class="header__link" href="#proyectos">Proyectos</a>
+        <a class="header__link" href="#habilidades">Habilidades</a>
+        <a class="header__link" href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="profile" id="inicio">
+        <div class="profile__avatar"><span class="profile__initial">D</span></div>
+        <div class="profile__info">
+          <h1 class="profile__name">dameowth</h1>
+          <p class="profile__role">Desarrollo web</p>
+          <p class="profile__bio">Construyo aplicaciones con JavaScript orientado a objetos, React y bases de datos. Me gusta separar responsabilidades y escribir código que se pueda leer.</p>
+        </div>
+      </section>
+
+      <section id="proyectos">
+        <h2 class="section-title">Proyectos</h2>
+        <ul class="projects__list"></ul>
+      </section>
+
+      <section id="habilidades">
+        <h2 class="section-title">Habilidades</h2>
+        <ul class="skills__list"></ul>
+      </section>
+
+      <section class="contact" id="contacto">
+        <h2 class="contact__title">Contacto</h2>
+        <div class="contact__links">
+          <a class="contact__link" href="mailto:st23030154@utlaguna.edu.mx">Correo</a>
+          <a class="contact__link" href="https://github.com/dameowth" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">© 2026 dameowth</footer>
+  </div>
+
+  <template id="project-template">
+    <li class="project">
+      <div class="project__cover"></div>
+      <h3 class="project__title"></h3>
+      <p class="project__text"></p>
+      <ul class="project__tags"></ul>
+      <a class="project__link" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+    </li>
+  </template>
+</body>
+</html>

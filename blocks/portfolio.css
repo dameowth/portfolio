@@ -1,0 +1,54 @@
+/* Encabezado */
+.header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0; }
+.header__brand { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: var(--text); text-decoration: none; }
+.header__nav { display: flex; flex-wrap: wrap; gap: 12px; }
+.header__link,
+.contact__link,
+.project__link {
+  padding: 10px 20px;
+  border-radius: var(--radius-pill);
+  box-shadow: var(--raised-sm);
+  color: var(--text);
+  font-size: 15px;
+  text-decoration: none;
+  transition: box-shadow 0.2s;
+}
+.header__link:hover,
+.contact__link:hover,
+.project__link:hover { box-shadow: var(--inset-sm); color: var(--accent); }
+
+/* Perfil */
+.profile { display: flex; align-items: center; gap: 32px; padding: 48px 0 16px; }
+.profile__avatar { flex: none; width: 128px; height: 128px; display: grid; place-items: center; border-radius: 50%; box-shadow: var(--raised); }
+.profile__initial { width: 92px; height: 92px; display: grid; place-items: center; border-radius: 50%; box-shadow: var(--inset); font-size: 40px; font-weight: 800; color: var(--accent); }
+.profile__name { margin: 0; font-size: clamp(36px, 6vw, 56px); line-height: 1.1; letter-spacing: -0.03em; text-shadow: 2px 2px 3px var(--shadow-light); }
+.profile__role { margin: 4px 0 12px; font-size: 18px; font-weight: 600; color: var(--accent); }
+.profile__bio { margin: 0; max-width: 56ch; color: var(--text-soft); }
+
+.section-title { margin: 56px 0 24px; font-size: 26px; letter-spacing: -0.02em; }
+
+/* Proyectos */
+.projects__list { list-style: none; margin: 0; padding: 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 32px; }
+.project { display: flex; flex-direction: column; gap: 14px; padding: 20px; border-radius: var(--radius); box-shadow: var(--raised); }
+.project__cover { height: 150px; display: grid; place-items: center; border-radius: 16px; box-shadow: var(--inset); background-size: cover; background-position: center; font-size: 48px; font-weight: 800; color: var(--accent); }
+.project__title { margin: 0; font-size: 20px; }
+.project__text { margin: 0; color: var(--text-soft); }
+.project__tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.project__tag { padding: 4px 12px; border-radius: var(--radius-pill); box-shadow: var(--inset-sm); font-size: 13px; }
+.project__link { margin-top: auto; align-self: flex-start; font-weight: 600; color: var(--accent); }
+
+/* Habilidades */
+.skills__list { list-style: none; margin: 0; padding: 8px; display: flex; flex-wrap: wrap; gap: 16px; }
+.skills__item { padding: 10px 22px; border-radius: var(--radius-pill); box-shadow: var(--raised-sm); font-weight: 600; }
+
+/* Contacto */
+.contact { margin-top: 56px; padding: 28px; border-radius: var(--radius); box-shadow: var(--raised); }
+.contact__title { margin: 0 0 16px; font-size: 22px; }
+.contact__links { display: flex; flex-wrap: wrap; gap: 16px; }
+
+.footer { margin-top: 48px; text-align: center; font-size: 14px; color: var(--text-soft); }
+
+@media (max-width: 600px) {
+  .profile { flex-direction: column; text-align: center; }
+  .profile__bio { margin: 0 auto; }
+}
