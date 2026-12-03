@@ -1,5 +1,5 @@
-import Section from "../components/Section.js";
-import ProjectCard from "../components/ProjectCard.js";
+import Section from "./components/Section.js";
+import ProjectCard from "./components/ProjectCard.js";
 
 const projects = [
   {
